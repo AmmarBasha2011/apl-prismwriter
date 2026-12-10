@@ -3,7 +3,7 @@
  "package": "prismWriter",
  "version": "1.0.0",
  "title": "مكتبة prismwriter للغة APL",
- "description": "مكتبة prismWriter للغة APL. كلمات عربية للغة APL تلف حزمة prismWriter.",
+ "description": "إنشاء ملفات GraphPad Prism وتعديلها بأسماء عربية: الجداول والنسخ الاحتياطية.",
  "entry": "prismwriter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
